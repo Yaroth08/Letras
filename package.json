@@ -1,0 +1,22 @@
+{
+  "name": "letras-spotify",
+  "version": "1.1.0",
+  "description": "Letra en vivo de lo que suena en Spotify",
+  "author": "Letras Spotify",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "local.letras.spotify",
+    "productName": "Letras Spotify",
+    "files": ["main.js", "preload.js", "index.html", "icon.png"],
+    "win": { "target": "nsis", "icon": "icon.png" },
+    "nsis": { "oneClick": true, "perMachine": false }
+  }
+}
